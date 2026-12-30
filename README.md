@@ -18,7 +18,7 @@
 ---
 
 <p align="center">
-  <img src="./skill-tree.svg" width="100%" alt="My professional and technical skills">
+  <img src="./skill-tree-v3.svg" width="100%" alt="My professional and technical skills">
 </p>
 
 ---
