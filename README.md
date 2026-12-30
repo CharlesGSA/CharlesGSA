@@ -15,3 +15,15 @@
 </p>
 
 ## Digital Law Specialist | IGF-1 enjoyer | Vibe coder
+---
+
+<p align="center">
+  <img src="./skill-tree.svg" width="100%" alt="My professional and technical skills">
+</p>
+
+---
+
+<p align="center">
+  <img src="./mascot.gif" width="140" alt="My animated pixel art character">
+</p>
+
