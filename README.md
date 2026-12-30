@@ -14,4 +14,4 @@
   <img src="./bio.svg" width="100%" alt="AI enthusiast. The sooner AI replaces humanity, the sooner I can dedicate my life to playing Minecraft, baking apple pies and riding motorcycles.">
 </p>
 
-### Digital Law Specialist | IGF-1 enjoyer
+## Digital Law Specialist | IGF-1 enjoyer
