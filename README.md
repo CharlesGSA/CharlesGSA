@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.gif" width="100%" alt="Sunset adventure">
+</p>
+
 # About me
 
 AI enthusiast. The sooner AI replaces humanity, the sooner I can dedicate my life to playing Minecraft, baking apple pies and riding motorcycles.
