@@ -3,13 +3,15 @@
 </p>
 
 <p align="center">
-  <i>“Freedom is a feature, not a bug.”</i>
+  <img src="./quote.svg" width="85%" alt="Freedom is a feature, not a bug.">
 </p>
 
 ---
 
-# About me
+<img src="./about.svg" width="180" alt="About me">
 
-AI enthusiast. The sooner AI replaces humanity, the sooner I can dedicate my life to playing Minecraft, baking apple pies and riding motorcycles.
+<p>
+  <img src="./bio.svg" width="100%" alt="AI enthusiast. The sooner AI replaces humanity, the sooner I can dedicate my life to playing Minecraft, baking apple pies and riding motorcycles.">
+</p>
 
 **Digital Law Specialist | IGF-1 enjoyer**
